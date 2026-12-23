@@ -55,6 +55,8 @@ searchsploit -x 17491
 
 **Результат:** найден модуль **EDB-ID 17491** — vsftpd 2.3.4 Backdoor Command Execution.
 
+![screenshots/searchsploit.jpg](screenshots/searchsploit.jpg)
+
 ### История бэкдора (кратко)
 
 В июле 2011 года в исходный код vsftpd 2.3.4, скачанный с официального сайта, был внедрён бэкдор. При подключении к FTP с именем пользователя, содержащим последовательность `:)`, открывался шелл на порту 6200.
@@ -78,6 +80,7 @@ searchsploit -x 17491
 sudo nmap -sS 192.168.56.20
 ```
 ![screenshots/sScan.jpg](screenshots/sScan.jpg)
+
 **Что делает:** nmap сам собирает TCP-пакеты «сырым» сокетом, не завершая рукопожатие. Классическое «полуоткрытое» сканирование.
 
 **Захват в Wireshark:** интерфейс `eth1` (host-only сеть), capture-фильтр `host 192.168.56.20`.
@@ -89,6 +92,8 @@ sudo nmap -sS 192.168.56.20
 **Урок:** перед захватом всегда проверять `ip a` — на каком интерфейсе живёт нужная сеть.
 
 ### Ключевой кадр: порт 21 в дампе sSCAN.pcapng
+
+![screenshots/tcp21.jpg](screenshots/tcp21.jpg)
 
 | № | Направление | Пакет | Значение |
 |---|-------------|-------|----------|
@@ -116,6 +121,8 @@ nmap -sT 192.168.56.20
 ```
 
 **Что делает:** сканер просит ядро ОС установить соединение обычным `connect()` — рукопожатие доводится до конца.
+
+![screenshots/sTScan.jpg](screenshots/sTScan.jpg)
 
 ### Порт 21 в дампе sTSCAN.pcapng
 
@@ -147,6 +154,8 @@ tcp.flags.syn == 1 && tcp.flags.ack == 1 — ответы цели (SYN-ACK)
 tcp.flags.reset == 1                      — все RST
 tcp.port == 21                            — история одного порта
 ```
+
+![screenshots/tcp21_1.jpg](screenshots/tcp21_1.jpg)
 
 **Урок по фильтрам:** фильтр `syn==1 && ack==0` скрывает SYN-ACK и RST — «исчезновение» пакетов было особенностью фильтра, а не отсутствием пакетов. Фильтр нужен, когда дамп грязный; в чистом захвате из 5 пакетов он только мешает.
 
@@ -210,7 +219,7 @@ PORT   STATE    SERVICE
 
 - [captures/sSCAN.pcapng](captures/sSCAN.pcapng) — дамп SYN-сканирования;
 - [captures/sTSCAN.pcapng](captures/sTSCAN.pcapng) — дамп connect-сканирования;
-- скриншоты: порт 21 в обоих режимах, SYN без ответа на порту 80.
+- 
 
 ---
 
