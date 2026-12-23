@@ -207,7 +207,7 @@ PORT   STATE    SERVICE
 
 ## Артефакты
 
-- `captures/ssSCAN.pcapng` — дамп SYN-сканирования;
+- `captures/sSCAN.pcapng` — дамп SYN-сканирования;
 - `captures/sTSCAN.pcapng` — дамп connect-сканирования;
 - скриншоты: порт 21 в обоих режимах, SYN без ответа на порту 80.
 
