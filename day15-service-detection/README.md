@@ -24,7 +24,7 @@ sudo nmap -sV 192.168.56.20
 
 **Что делает:** `-sV` после определения открытых портов «разговаривает» с каждым сервисом и пытается определить его версию (баннер, протокольные ответы).
 
-[screenshots/sVScan.jpeg](screenshots/sVScan.jpeg)
+![screenshots/sVScan.jpeg](screenshots/sVScan.jpeg)
 
 **Ключевой результат:**
 
@@ -77,7 +77,7 @@ searchsploit -x 17491
 ```bash
 sudo nmap -sS 192.168.56.20
 ```
-[screenshots/sScan.jpg](screenshots/sScan.jpg)
+![screenshots/sScan.jpg](screenshots/sScan.jpg)
 **Что делает:** nmap сам собирает TCP-пакеты «сырым» сокетом, не завершая рукопожатие. Классическое «полуоткрытое» сканирование.
 
 **Захват в Wireshark:** интерфейс `eth1` (host-only сеть), capture-фильтр `host 192.168.56.20`.
