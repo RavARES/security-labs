@@ -219,7 +219,7 @@ PORT   STATE    SERVICE
 
 - [captures/sSCAN.pcapng](captures/sSCAN.pcapng) — дамп SYN-сканирования;
 - [captures/sTSCAN.pcapng](captures/sTSCAN.pcapng) — дамп connect-сканирования;
-- 
+- Итоговый отчет [docs/day15_conspect.pdf](docs/day15_conspect.pdf) 
 
 ---
 
