@@ -8,7 +8,7 @@
 | День | Тема | Статус |
 |------|------|--------|
 | 20 | TCP-сканирование и анализ трафика (nmap + Wireshark) | ✅ [смотреть →](day20-tcp-scanning/) |
-| 15 | Обнаружение сервисов, searchsploit, -sS vs -sT, iptables | ✅ [смотреть →](day15-service-detection/) |
+| 22 | Обнаружение сервисов, searchsploit, -sS vs -sT, iptables | ✅ [смотреть →](day22-service-detection/) |
 
 
 ## Навыки
