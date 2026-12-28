@@ -234,7 +234,8 @@ PORT   STATE    SERVICE
 
 ---
 
-## Что дальше (день 17)
+## Что дальше (день 16)
 
+- серверная роль Metasploitable
 - TCP-флаги на реальных пакетах
 - Metasploit Framework: запуск модуля vsftpd 2.3.4 backdoor (EDB-ID 17491 / msfconsole) запланирован на 28 день.
