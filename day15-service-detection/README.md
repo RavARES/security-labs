@@ -1,4 +1,6 @@
-# День 15. Обнаружение сервисов, подбор эксплойтов и анализ трафика
+# День 22. Обнаружение сервисов, подбор эксплойтов и анализ трафика
+
+> По плану обучения: день 22 (частично: -sV; добрать -O и -p 1-1000) + день 25 (iptables, DROP). Сверх плана: searchsploit и полное сравнение -sS vs -sT — им закрывается остаток дня 20;;
 
 **Стенд:** Kali Linux (VM) + Metasploitable 2 (VM), изолированная сеть VirtualBox (192.168.56.0/24)
 **Цель сканирования:** 192.168.56.20 (Metasploitable 2)
@@ -219,7 +221,7 @@ PORT   STATE    SERVICE
 
 - [captures/sSCAN.pcapng](captures/sSCAN.pcapng) — дамп SYN-сканирования;
 - [captures/sTSCAN.pcapng](captures/sTSCAN.pcapng) — дамп connect-сканирования;
-- Итоговый отчет [docs/day15_conspect.pdf](docs/day15_conspect.pdf) 
+- Итоговый отчет [docs/day22_conspect.pdf](docs/day22_conspect.pdf) 
 
 ---
 
@@ -232,7 +234,7 @@ PORT   STATE    SERVICE
 
 ---
 
-## Что дальше (день 16)
+## Что дальше (день 17)
 
-- Metasploit Framework: запуск модуля vsftpd 2.3.4 backdoor (EDB-ID 17491 / msfconsole).
-- Первая демонстрация пути «версия → эксплойт → шелл» на стенде.
+- TCP-флаги на реальных пакетах
+- Metasploit Framework: запуск модуля vsftpd 2.3.4 backdoor (EDB-ID 17491 / msfconsole) запланирован на 28 день.
