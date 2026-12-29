@@ -11,9 +11,8 @@
 | 16 | Серверная роль в labnet (Metasploitable как сервер) | ✅ [смотреть →](Day16-Ports-Processes-Logs/) |
 | 17 | TCP флаги | -------- |
 | 19 | ARP | -------- |
-| 20 | ... | ✅ [смотреть →](day20-tcp-scanning/) |
-| 22 | ... | ✅ [смотреть →](day22-service-detection/) |
-
+| 20 | TCP-сканирование и анализ трафика (nmap + Wireshark)| ✅ [смотреть →](day20-tcp-scanning/) |
+| 22 | Обнаружение сервисов, searchsploit, -sS vs -sT, iptables| ✅ [смотреть →](day22-service-detection/) |
 | 28 | Metasploit | -------- |
 
 
