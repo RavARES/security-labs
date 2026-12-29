@@ -165,7 +165,7 @@ Wireshark показывает относительные числа (отсчё
 - [ ] [day16_curl](captures/day16_curl.pcapng)
 - [ ] Скрины: sudo netstat с PID; /etc/inetd.conf; ps aux apache2;
       access.log до и после curl; диалог в Wireshark; развёрнутый TCP-пакет №6 (PSH)
-- [ ] [шпаргалка команд](shpargalka_komandy.pdf)
+- [ ] [шпаргалка команд](docs/shpargalka_komandy.pdf)
 - [ ] [конспект дня](docs/day16_conspect.pdf)
 
 ## Выводы дня
