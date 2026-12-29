@@ -19,13 +19,19 @@
     sudo netstat -tlnp        # без sudo колонка PID/Program пустая
     netstat -tlnp | grep 80   # фильтр по порту
 
+![Day_16_grepp_80](screenshots/Day_16_grepp_80.jpeg)
+
 ### 2. Процессы
 
     ps aux | grep apache2
+    
+![Day_16_grepp](screenshots/Day_16_grepp.jpeg)
 
 ### 3. Логи Apache
 
     sudo tail -n 5 /var/log/apache2/access.log
+
+![Day_16_curl](screenshots/Day_16_curl.jpeg)
 
 ### 4. Конфиг супер-сервера
 
@@ -34,6 +40,8 @@
 ### 5. curl с Kali
 
     curl -v http://192.168.56.20
+
+![Day_16_curl_kali](screenshots/Day_16_curl_kali.jpeg)
 
 ### 6. Захват в Wireshark
 
@@ -117,6 +125,8 @@
 | 11 | MS → Kali | FIN, ACK |
 | 12 | Kali → MS | ACK — соединение CLOSED |
 
+![Day_16_dump](screenshots/Day_16_dump.jpeg)
+
 Флаги PSH скрыты за строками 6 и 8 (Wireshark показывает протокол HTTP).
 Флаги PSH и FIN — новинка относительно дней 20–22: там сканер только
 стучался, здесь соединение живёт по-настоящему.
@@ -155,7 +165,8 @@ Wireshark показывает относительные числа (отсчё
 - [ ] captures/day16_curl.pcapng
 - [ ] Скрины: sudo netstat с PID; /etc/inetd.conf; ps aux apache2;
       access.log до и после curl; диалог в Wireshark; развёрнутый TCP-пакет №6 (PSH)
-- [ ] shpargalka_komandy.pdf — сводная шпаргалка команд
+- [ ] [шпаргалка команд](shpargalka_komandy.pdf)
+- [ ] [конспект дня](docs/day16_conspect.pdf)
 
 ## Выводы дня
 
