@@ -8,7 +8,7 @@
 
 | День | Тема | Статус |
 |------|------|--------|
-| 16 | Серверная роль в labnet (Metasploitable как сервер) |✅[смотреть →](Day 16 — Ports, Processes and Logs)|
+| 16 | Серверная роль в labnet (Metasploitable как сервер) |✅[смотреть →](tree/main/Day16—Ports-Processes-Logs)|
 | 17 | TCP флаги | -------- |
 | 19 | ARP | -------- |
 | 20 | TCP-сканирование и анализ трафика (nmap + Wireshark) | ✅ [смотреть →](tree/main/day20-tcp-scanning) |
